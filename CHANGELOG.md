@@ -4,6 +4,23 @@ All notable changes to this project are documented in this file. The format foll
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-07
+
+### Security
+
+- Requires `zephyrus-framework/core` `^3.19`, which brings `phpmailer/phpmailer` `^7.4`: PHPMailer 7.4.0 fixes eight
+  published advisories that 6.x does not get (see the
+  [core 3.19.0 changelog](https://github.com/zephyrus-framework/core/blob/v3.19.0/CHANGELOG.md#3190---2026-12-04)).
+  A site updates with `composer update zephyrus-framework/leaf-core -W`; without `-W`, Composer keeps PHPMailer
+  6.12.0 locked and refuses the update. A static build never sends mail, so a site's pages do not change.
+
+### Changed
+
+- A locale that is not a locale tag in `config.yml` (`localization.locale`, or an entry of
+  `localization.supported_locales` such as `../escaped`) is refused with core's message, as it already was with core
+  3.18.1 installed: `field 'supportedLocales[1]' has invalid value "../escaped": must be a locale tag, such as fr or
+  pt-BR.` A tag that core accepts and Leaf refuses (`fr_ca`) keeps Leaf's message.
+
 ## [1.0.0] - 2026-11-26
 
 First stable version. From here on, what is public does not break before 2.0: see
