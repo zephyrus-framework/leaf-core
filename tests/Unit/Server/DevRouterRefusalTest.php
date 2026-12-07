@@ -71,8 +71,7 @@ final class DevRouterRefusalTest extends TestCase
         self::assertIsResource($stderr);
         $body = $this->serve("define('ROOT_DIR', " . var_export($this->root, true) . ");\nnew class () extends \\Leaf\\Kernel {};", $stderr);
 
-        $message = 'Configuration section \'localization\' field \'supported_locales\' has invalid value "../escaped": '
-            . 'a lowercase language code of 2 or 3 letters, optionally followed by hyphenated subtags of 2 to 8 letters or digits (such as "fr" or "fr-ca").' . PHP_EOL;
+        $message = 'Configuration section \'localization\' field \'supportedLocales[0]\' has invalid value "../escaped": must be a locale tag, such as fr or pt-BR.' . PHP_EOL;
         self::assertSame($message, $body);
         rewind($stderr);
         self::assertSame($message, stream_get_contents($stderr));

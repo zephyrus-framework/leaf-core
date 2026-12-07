@@ -73,8 +73,7 @@ final class KernelLocaleTest extends TestCase
             self::fail('expected a refusal');
         } catch (ConfigurationException $e) {
             self::assertSame(
-                'Configuration section \'localization\' field \'supported_locales\' has invalid value "../escaped": '
-                . 'a lowercase language code of 2 or 3 letters, optionally followed by hyphenated subtags of 2 to 8 letters or digits (such as "fr" or "fr-ca").',
+                'Configuration section \'localization\' field \'supportedLocales[1]\' has invalid value "../escaped": must be a locale tag, such as fr or pt-BR.',
                 $e->getMessage(),
             );
         }
@@ -195,8 +194,7 @@ final class KernelLocaleTest extends TestCase
             self::fail('expected a refusal');
         } catch (ConfigurationException $e) {
             self::assertSame(
-                'Configuration section \'localization\' field \'locale\' has invalid value "../x": '
-                . 'a lowercase language code of 2 or 3 letters, optionally followed by hyphenated subtags of 2 to 8 letters or digits (such as "fr" or "fr-ca").',
+                'Configuration section \'localization\' field \'locale\' has invalid value "../x": must be a locale tag, such as fr or pt-BR.',
                 $e->getMessage(),
             );
         }
