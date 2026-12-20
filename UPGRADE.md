@@ -1,9 +1,18 @@
-# Upgrading from 0.1.x to 1.0
+# Upgrading from 0.1.x to 1.1
 
 Leaf 1.0.0 is the first stable version of `zephyrus-framework/leaf-core`, the theme
 `zephyrus-framework/leaf` and the CLI `zephyrus-framework/leaf-cli`, released under the same number.
 See the [changelog](CHANGELOG.md) for the full list and
 [Versioning and stability](https://leaf.ophelios.com/getting-started/versioning/) for what is public.
+
+## From 1.0.1 to 1.1.0
+
+Only the Composer tier changes. leaf-core 1.1.0 requires PHP 8.5 or later and `zephyrus-framework/core` `^3.20`.
+Move the site to PHP 8.5 or later, then run `composer update zephyrus-framework/leaf-core -W`. Under PHP 8.4,
+Composer keeps the site on 1.0.x. The Binary tier does not change: CLI v1.0.1 embeds leaf-core 1.0.1 and builds
+with PHP 8.4 or later.
+
+The sections below cover the move from 0.1.x to 1.0.
 
 ## Composer tier
 

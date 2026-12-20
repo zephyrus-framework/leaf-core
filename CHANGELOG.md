@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file. The format foll
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-20
+
+### Changed
+
+- Requires PHP 8.5 or later and `zephyrus-framework/core` `^3.20`, which raises its PHP floor to 8.5 and changes
+  nothing else (see the
+  [core 3.20.0 changelog](https://github.com/zephyrus-framework/core/blob/v3.20.0/CHANGELOG.md#3200---2026-12-20)).
+  A site on PHP 8.5 or later updates with `composer update zephyrus-framework/leaf-core -W`. Under PHP 8.4, Composer
+  keeps the site on 1.0.x. The Binary tier does not change: CLI v1.0.1 embeds leaf-core 1.0.1 and builds with PHP 8.4
+  or later.
+
 ## [1.0.1] - 2026-12-07
 
 ### Security
