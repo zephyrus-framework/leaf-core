@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1e50785298f4aa71a15e9680071e3661",
+    "content-hash": "c0e50c37ecb32341b8c51ee27a79038e",
     "packages": [
         {
             "name": "dflydev/dot-access-data",
@@ -146,16 +146,16 @@
         },
         {
             "name": "latte/latte",
-            "version": "v3.1.9",
+            "version": "v3.1.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/latte.git",
-                "reference": "0b31b39970b9e6d05c5ec9a6407498782a479523"
+                "reference": "72c91b8558ca0deba79ea6119c3c2d7a1d393983"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/latte/zipball/0b31b39970b9e6d05c5ec9a6407498782a479523",
-                "reference": "0b31b39970b9e6d05c5ec9a6407498782a479523",
+                "url": "https://api.github.com/repos/nette/latte/zipball/72c91b8558ca0deba79ea6119c3c2d7a1d393983",
+                "reference": "72c91b8558ca0deba79ea6119c3c2d7a1d393983",
                 "shasum": ""
             },
             "require": {
@@ -228,10 +228,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nette/latte/issues",
-                "source": "https://github.com/nette/latte/tree/v3.1.9"
+                "source": "https://github.com/nette/latte/tree/v3.1.11"
             },
-            "time": "2026-11-18T02:55:27+00:00",
-            "published-time": "2026-11-18T03:04:47+00:00"
+            "time": "2026-12-02T15:31:23+00:00",
+            "published-time": "2026-12-02T15:34:09+00:00"
         },
         {
             "name": "league/commonmark",
@@ -1118,16 +1118,16 @@
         },
         {
             "name": "symfony/yaml",
-            "version": "v7.4.23",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "1e601207ffe627a2e621faa9d661f1d32dcf1cec"
+                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/1e601207ffe627a2e621faa9d661f1d32dcf1cec",
-                "reference": "1e601207ffe627a2e621faa9d661f1d32dcf1cec",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
+                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
                 "shasum": ""
             },
             "require": {
@@ -1170,7 +1170,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v7.4.23"
+                "source": "https://github.com/symfony/yaml/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -1190,21 +1190,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T08:27:22+00:00",
-            "published-time": "2026-11-04T11:28:41+00:00"
+            "time": "2026-12-16T07:48:08+00:00",
+            "published-time": "2026-12-16T08:31:21+00:00"
         },
         {
             "name": "tracy/tracy",
-            "version": "v2.12.2",
+            "version": "v2.12.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/tracy.git",
-                "reference": "2664bd9456cb745ff1fb0b31efa79fe2f411bef3"
+                "reference": "05919f5d793bc7eb938e5a9c1480495bb2385f97"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/tracy/zipball/2664bd9456cb745ff1fb0b31efa79fe2f411bef3",
-                "reference": "2664bd9456cb745ff1fb0b31efa79fe2f411bef3",
+                "url": "https://api.github.com/repos/nette/tracy/zipball/05919f5d793bc7eb938e5a9c1480495bb2385f97",
+                "reference": "05919f5d793bc7eb938e5a9c1480495bb2385f97",
                 "shasum": ""
             },
             "require": {
@@ -1217,9 +1217,9 @@
             },
             "require-dev": {
                 "latte/latte": "^2.5 || ^3.0",
-                "nette/di": "^3.0",
+                "nette/di": "^3.1",
                 "nette/http": "^3.0",
-                "nette/mail": "^3.0 || ^4.0",
+                "nette/mail": "^3.1 || ^4.0",
                 "nette/phpstan-rules": "^1.0",
                 "nette/tester": "^2.6",
                 "nette/utils": "^3.0 || ^4.0",
@@ -1270,10 +1270,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nette/tracy/issues",
-                "source": "https://github.com/nette/tracy/tree/v2.12.2"
+                "source": "https://github.com/nette/tracy/tree/v2.12.3"
             },
-            "time": "2026-10-21T05:14:18+00:00",
-            "published-time": "2026-10-21T23:23:22+00:00"
+            "time": "2026-12-01T14:14:15+00:00",
+            "published-time": "2026-12-01T14:21:02+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
@@ -1362,16 +1362,16 @@
         },
         {
             "name": "zephyrus-framework/core",
-            "version": "v3.19.0",
+            "version": "v3.20.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zephyrus-framework/core.git",
-                "reference": "cb3fecc8811d8a61ea8d256fa63caf10e31e2599"
+                "reference": "fc62d626889bf79c92fc7522f054e8fe9ea901c4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zephyrus-framework/core/zipball/cb3fecc8811d8a61ea8d256fa63caf10e31e2599",
-                "reference": "cb3fecc8811d8a61ea8d256fa63caf10e31e2599",
+                "url": "https://api.github.com/repos/zephyrus-framework/core/zipball/fc62d626889bf79c92fc7522f054e8fe9ea901c4",
+                "reference": "fc62d626889bf79c92fc7522f054e8fe9ea901c4",
                 "shasum": ""
             },
             "require": {
@@ -1381,7 +1381,7 @@
                 "ext-pdo": "*",
                 "ext-sodium": "*",
                 "latte/latte": "^3.1",
-                "php": "^8.4",
+                "php": "^8.5",
                 "phpmailer/phpmailer": "^7.4",
                 "symfony/yaml": "^7.4.23",
                 "tracy/tracy": "^2.10",
@@ -1411,13 +1411,13 @@
             "license": [
                 "MIT"
             ],
-            "description": "Cohesive PHP 8.4+ framework: attribute routing, immutable HTTP, typed config, and security middleware out of the box.",
+            "description": "Cohesive PHP 8.5+ framework: attribute routing, immutable HTTP, typed config, and security middleware out of the box.",
             "support": {
                 "issues": "https://github.com/zephyrus-framework/core/issues",
-                "source": "https://github.com/zephyrus-framework/core/tree/v3.19.0"
+                "source": "https://github.com/zephyrus-framework/core/tree/v3.20.0"
             },
-            "time": "2026-12-04T20:49:07+00:00",
-            "published-time": "2026-12-07T20:10:49+00:00"
+            "time": "2026-12-20T17:31:43+00:00",
+            "published-time": "2026-12-20T17:35:26+00:00"
         }
     ],
     "packages-dev": [
@@ -3361,7 +3361,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.4",
+        "php": "^8.5",
         "ext-intl": "*",
         "ext-mbstring": "*"
     },
