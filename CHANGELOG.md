@@ -4,6 +4,19 @@ All notable changes to this project are documented in this file. The format foll
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.1.1] - 2026-12-23
+
+### Security
+
+- Requires `league/commonmark` `^2.11.1` (it was `^2.10.2`): about 32 KB of Markdown made of many small tables could
+  exhaust PHP's memory
+  ([GHSA-3jp3-hwvj-8g9p](https://github.com/thephpleague/commonmark/security/advisories/GHSA-3jp3-hwvj-8g9p)). Only a
+  site that builds Markdown written by people it does not trust is exposed. A site updates with
+  `composer update zephyrus-framework/leaf-core -W`; without `-W`, Composer keeps the locked commonmark and stays on
+  1.1.0. From 2.10.16, commonmark links bare URLs and reads tables more closely to GitHub (see its
+  [releases](https://github.com/thephpleague/commonmark/releases)): check a page that relies on either. Under PHP 8.4,
+  leaf-core stays on 1.0.x: run `composer update league/commonmark` there.
+
 ## [1.1.0] - 2026-12-20
 
 ### Changed
