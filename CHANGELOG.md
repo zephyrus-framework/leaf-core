@@ -4,6 +4,29 @@ All notable changes to this project are documented in this file. The format foll
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.1.2] - 2027-01-01
+
+### Security
+
+- Requires `zephyrus-framework/core` `^3.20.3` (it was `^3.20`), which requires Latte 3.1.13, PHPMailer 7.5.2 and
+  phpdotenv 5.8.1 or later. With an older Latte, a value placed in a link made of several parts, in a `<script>` inside
+  an inline `<svg>`, or in a comment or JSON attribute inside `<textarea>` or `<noscript>` could run as script. Leaf
+  prints the site's own content and configuration, and no template of the theme puts a visitor's value in one of these
+  forms: only a site that builds content written by people it does not trust, through its own template overrides, is
+  exposed. A static build sends no mail, and Leaf uses phpdotenv only to load the site's own `.env`.
+- Requires `league/commonmark` `^2.12` (it was `^2.11.1`), which limits the Embed extension
+  ([GHSA-5gh6-chcf-gvwv](https://github.com/thephpleague/commonmark/security/advisories/GHSA-5gh6-chcf-gvwv)). Leaf
+  does not register it: a site is exposed only if its own code does.
+- A site updates with `composer update zephyrus-framework/leaf-core -W`; without `-W`, Composer stays on 1.1.1. Under
+  PHP 8.4, leaf-core stays on 1.0.x: run `composer update -W zephyrus-framework/core league/commonmark` there.
+- What can change: in a template override, `href="{$base}{$path}"` drops a `$path` that has a colon with no `/`, `?` or
+  `#` before it; join the values, `href="{$base . $path}"`, which also has the whole address checked for a dangerous
+  scheme, but not for a link to another site (full list in the
+  [core upgrade guide](https://github.com/zephyrus-framework/core/blob/v3.20.3/UPGRADE.md#from-3202-to-3203)). A double
+  quote never closed in `.env` now stops the build. commonmark 2.12 and 2.13 render a few things differently, such as
+  links next to brackets, `*` next to `~` and empty front matter (see its
+  [releases](https://github.com/thephpleague/commonmark/releases)).
+
 ## [1.1.1] - 2026-12-23
 
 ### Security
