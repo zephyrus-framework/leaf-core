@@ -5,6 +5,13 @@ Leaf 1.0.0 is the first stable version of `zephyrus-framework/leaf-core`, the th
 See the [changelog](CHANGELOG.md) for the full list and
 [Versioning and stability](https://leaf.ophelios.com/getting-started/versioning/) for what is public.
 
+## From 1.1.1 to 1.1.2
+
+Run `composer update zephyrus-framework/leaf-core -W`, so that Composer also moves `zephyrus-framework/core` to 3.20.3
+or later and `league/commonmark` to 2.12 or later. Under PHP 8.4, stay on 1.0.x and run
+`composer update -W zephyrus-framework/core league/commonmark`. A site with its own template overrides or a `.env`
+file should read the [changelog](CHANGELOG.md) for what can change.
+
 ## From 1.1.0 to 1.1.1
 
 Nothing to change in a site. Run `composer update zephyrus-framework/leaf-core -W`, so that Composer also moves
