@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5eaeea1110dc21c1cc8909383c3b815a",
+    "content-hash": "743f3a6ac7d3a2bab1cd84b4a58bf908",
     "packages": [
         {
             "name": "dflydev/dot-access-data",
@@ -146,16 +146,16 @@
         },
         {
             "name": "latte/latte",
-            "version": "v3.1.11",
+            "version": "v3.1.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/latte.git",
-                "reference": "72c91b8558ca0deba79ea6119c3c2d7a1d393983"
+                "reference": "0d8fd7eebbffeb913614c58495260ad76b549002"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/latte/zipball/72c91b8558ca0deba79ea6119c3c2d7a1d393983",
-                "reference": "72c91b8558ca0deba79ea6119c3c2d7a1d393983",
+                "url": "https://api.github.com/repos/nette/latte/zipball/0d8fd7eebbffeb913614c58495260ad76b549002",
+                "reference": "0d8fd7eebbffeb913614c58495260ad76b549002",
                 "shasum": ""
             },
             "require": {
@@ -228,23 +228,23 @@
             ],
             "support": {
                 "issues": "https://github.com/nette/latte/issues",
-                "source": "https://github.com/nette/latte/tree/v3.1.11"
+                "source": "https://github.com/nette/latte/tree/v3.1.13"
             },
-            "time": "2026-12-02T15:31:23+00:00",
-            "published-time": "2026-12-02T15:34:09+00:00"
+            "time": "2027-01-01T20:23:35+00:00",
+            "published-time": "2027-01-01T20:27:38+00:00"
         },
         {
             "name": "league/commonmark",
-            "version": "2.11.2",
+            "version": "2.13.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "e1721303431039810a04f0adab57fa1f84524bd7"
+                "reference": "1c5249bb58fd1996c3d28ebcd4c3458f45d0de66"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/e1721303431039810a04f0adab57fa1f84524bd7",
-                "reference": "e1721303431039810a04f0adab57fa1f84524bd7",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/1c5249bb58fd1996c3d28ebcd4c3458f45d0de66",
+                "reference": "1c5249bb58fd1996c3d28ebcd4c3458f45d0de66",
                 "shasum": ""
             },
             "require": {
@@ -281,7 +281,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "2.12-dev"
+                    "dev-main": "2.14-dev"
                 }
             },
             "autoload": {
@@ -334,8 +334,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-23T22:35:43+00:00",
-            "published-time": "2026-12-23T22:37:23+00:00"
+            "time": "2026-12-31T11:53:51+00:00",
+            "published-time": "2026-12-31T12:02:37+00:00"
         },
         {
             "name": "league/config",
@@ -489,16 +489,16 @@
         },
         {
             "name": "nette/utils",
-            "version": "v4.1.6",
+            "version": "v4.1.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/utils.git",
-                "reference": "6bf24518accf32cf845bca305e0b92078700fd01"
+                "reference": "08d394957db169a7295fcd455f63af200721610d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/utils/zipball/6bf24518accf32cf845bca305e0b92078700fd01",
-                "reference": "6bf24518accf32cf845bca305e0b92078700fd01",
+                "url": "https://api.github.com/repos/nette/utils/zipball/08d394957db169a7295fcd455f63af200721610d",
+                "reference": "08d394957db169a7295fcd455f63af200721610d",
                 "shasum": ""
             },
             "require": {
@@ -548,49 +548,42 @@
                 {
                     "name": "David Grudl",
                     "homepage": "https://davidgrudl.com"
-                },
-                {
-                    "name": "Nette Community",
-                    "homepage": "https://nette.org/contributors"
                 }
             ],
-            "description": "🛠  Nette Utils: lightweight utilities for string & array manipulation, image handling, safe JSON encoding/decoding, validation, slug or strong password generating etc.",
-            "homepage": "https://nette.org",
+            "description": "🛠 Nette Utils: small, well-tested helpers you would otherwise write yourself. Strings and arrays with UTF-8 in mind, safe JSON, images, validators, the file system and more.",
+            "homepage": "https://doc.nette.org/utils",
             "keywords": [
-                "array",
-                "core",
-                "datetime",
+                "arrays",
+                "filesystem",
+                "helpers",
                 "images",
                 "json",
                 "nette",
-                "paginator",
-                "password",
-                "slugify",
-                "string",
-                "unicode",
+                "slug",
+                "strings",
                 "utf-8",
-                "utility",
+                "utilities",
                 "validation"
             ],
             "support": {
                 "issues": "https://github.com/nette/utils/issues",
-                "source": "https://github.com/nette/utils/tree/v4.1.6"
+                "source": "https://github.com/nette/utils/tree/v4.1.7"
             },
-            "time": "2026-10-20T17:07:56+00:00",
-            "published-time": "2026-10-20T17:48:30+00:00"
+            "time": "2026-12-26T19:58:23+00:00",
+            "published-time": "2026-12-26T20:01:47+00:00"
         },
         {
             "name": "phpmailer/phpmailer",
-            "version": "v7.5.0",
+            "version": "v7.5.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPMailer/PHPMailer.git",
-                "reference": "1e4667f4341d9c084a5ab1f1cb8399f99f5a6741"
+                "reference": "8329e383f55ed60ac0b877fcc8d319ac0c7ceb44"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPMailer/PHPMailer/zipball/1e4667f4341d9c084a5ab1f1cb8399f99f5a6741",
-                "reference": "1e4667f4341d9c084a5ab1f1cb8399f99f5a6741",
+                "url": "https://api.github.com/repos/PHPMailer/PHPMailer/zipball/8329e383f55ed60ac0b877fcc8d319ac0c7ceb44",
+                "reference": "8329e383f55ed60ac0b877fcc8d319ac0c7ceb44",
                 "shasum": ""
             },
             "require": {
@@ -651,7 +644,7 @@
             "description": "PHPMailer is a full-featured email creation and transfer class for PHP",
             "support": {
                 "issues": "https://github.com/PHPMailer/PHPMailer/issues",
-                "source": "https://github.com/PHPMailer/PHPMailer/tree/v7.5.0"
+                "source": "https://github.com/PHPMailer/PHPMailer/tree/v7.5.3"
             },
             "funding": [
                 {
@@ -659,8 +652,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-07T09:11:57+00:00",
-            "published-time": "2026-12-07T09:13:15+00:00"
+            "time": "2026-12-29T17:40:06+00:00",
+            "published-time": "2026-12-29T18:45:43+00:00"
         },
         {
             "name": "phpoption/phpoption",
@@ -1362,16 +1355,16 @@
         },
         {
             "name": "zephyrus-framework/core",
-            "version": "v3.20.0",
+            "version": "v3.20.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zephyrus-framework/core.git",
-                "reference": "fc62d626889bf79c92fc7522f054e8fe9ea901c4"
+                "reference": "0bdd975a3f36802452a3815459253ef2496e2ed5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zephyrus-framework/core/zipball/fc62d626889bf79c92fc7522f054e8fe9ea901c4",
-                "reference": "fc62d626889bf79c92fc7522f054e8fe9ea901c4",
+                "url": "https://api.github.com/repos/zephyrus-framework/core/zipball/0bdd975a3f36802452a3815459253ef2496e2ed5",
+                "reference": "0bdd975a3f36802452a3815459253ef2496e2ed5",
                 "shasum": ""
             },
             "require": {
@@ -1380,12 +1373,12 @@
                 "ext-mbstring": "*",
                 "ext-pdo": "*",
                 "ext-sodium": "*",
-                "latte/latte": "^3.1",
+                "latte/latte": "^3.1.13",
                 "php": "^8.5",
-                "phpmailer/phpmailer": "^7.4",
+                "phpmailer/phpmailer": "^7.5.2",
                 "symfony/yaml": "^7.4.23",
-                "tracy/tracy": "^2.10",
-                "vlucas/phpdotenv": "^5.6"
+                "tracy/tracy": "^2.12.3",
+                "vlucas/phpdotenv": "^5.8.1"
             },
             "require-dev": {
                 "infection/infection": "^0.35",
@@ -1414,10 +1407,10 @@
             "description": "Cohesive PHP 8.5+ framework: attribute routing, immutable HTTP, typed config, and security middleware out of the box.",
             "support": {
                 "issues": "https://github.com/zephyrus-framework/core/issues",
-                "source": "https://github.com/zephyrus-framework/core/tree/v3.20.0"
+                "source": "https://github.com/zephyrus-framework/core/tree/v3.20.3"
             },
-            "time": "2026-12-20T17:31:43+00:00",
-            "published-time": "2026-12-20T17:35:26+00:00"
+            "time": "2027-01-01T21:46:46+00:00",
+            "published-time": "2027-01-01T22:06:29+00:00"
         }
     ],
     "packages-dev": [
